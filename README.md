@@ -1,2 +1,3 @@
-# lite-bug-tracker-0bl2
-Automated issue comment bot repository
+# Lite Bug Tracker 0Bl2
+
+Automated issue comment bot repository.
